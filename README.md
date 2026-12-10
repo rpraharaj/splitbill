@@ -1,6 +1,6 @@
-# SettleUp · SplitBill
+# SettleUp (SplitBill): Group Expense Tracker
 
-SettleUp records shared expenses, calculates balances, and suggests who should pay whom. The checked-in configuration stores groups, members, expenses, and settings in your browser’s local storage.
+[SettleUp](https://hisab.rajeshpraharaj.com/) is a browser-based group expense tracker and bill splitter. It records shared expenses, calculates balances, and suggests who should pay whom. Groups, members, expenses, and settings are saved in your browser’s local storage.
 
 ## Run locally
 
